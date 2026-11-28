@@ -1,2 +1,3 @@
 # demo-repos
-my first demo github repository
+my first demo github repository.
+Author - Tanvi Goel
